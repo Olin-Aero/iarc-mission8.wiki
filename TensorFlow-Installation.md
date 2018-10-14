@@ -1,4 +1,4 @@
-# How To Install TensorFlow
+# How To Install
 See install page [https://www.tensorflow.org/install/](https://www.tensorflow.org/install/)  
 But basically:  
 * `pip install tensorflow`  
