@@ -33,7 +33,9 @@
 
 `sudo python setup.py install`
 
+In your ~/.bashrc file, add this line to the bottom:
 
+`export PYTHONPATH='$PYTHONPATH:$(PATH TO TENSORFLOW)/models/research`:`$(PATH TO TENSORFLOW)/models/research/slim'`
 
 # Test
 
