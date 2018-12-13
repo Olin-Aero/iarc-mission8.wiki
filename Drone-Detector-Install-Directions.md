@@ -1,5 +1,10 @@
 # Install Tensorflow
 
+## CPU
+`pip install tensorflow`
+## GPU
+`pip install tensorflow-gpu`
+
 # Install Protobuf
 
 `sudo apt-get install protobuf-compiler python-pil python-lxml`
@@ -18,7 +23,7 @@
 
 `unzip protoc-3.3.0-linux-x86_64.zip`
 
-`/home/humayun/tensorflow/protoc_3.3/bin/protoc object_detection/protos/*.proto --python_out=.tensorflow/models`
+`$(YOUR TENSORFLOW DIRECTORY PATH)/protoc_3.3/bin/protoc object_detection/protos/*.proto --python_out=.tensorflow/models`
 
 `export PYTHONPATH=$PYTHO$ NPATH:pwd:pwd/slim`
 
@@ -28,6 +33,8 @@
 
 `sudo python setup.py install`
 
+
+
 # Test
 
 Run from the directory where you cloned the Tensorflow models repo:
@@ -35,3 +42,4 @@ Run from the directory where you cloned the Tensorflow models repo:
 `python models/research/object_detection/builders/model_builder_test.py`
 
 # Download model
+
