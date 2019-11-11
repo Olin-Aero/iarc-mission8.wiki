@@ -3,6 +3,7 @@ We use a Pixhawk flight controller running [ArduPilot](http://ardupilot.org/copt
 # Autopilot Setup
 Follow this guide to wire up the electronics and configure the flight controller:
 http://ardupilot.org/copter/docs/initial-setup.html
+
 Note that we have been using MissionPlanner, but you may want to use a different program that is compatible with Linux. 
 
 # Onboard Computer Setup
